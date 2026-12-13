@@ -57,3 +57,11 @@ body.pocket-locked{overflow:hidden}
 .lesson-audio h3{font-size:19px;margin:0 0 8px}.lesson-audio p{line-height:1.5}
 .lesson-audio-actions{display:flex;gap:8px;flex-wrap:wrap}.lesson-audio-actions button{min-height:46px}
 .lesson-audio-current:empty{display:none}.lesson-audio-current{font-size:18px;margin-bottom:0}
+
+.hiragana-large{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif!important;font-size:38px!important;line-height:1.5!important;font-weight:600;margin:8px 0}
+.kana-breakdown{font-size:16px;line-height:1.65;color:var(--ink,#244f4b);margin:8px 0}
+.hiragana-cue{margin:10px 0 16px;padding:10px 14px;border-radius:12px;background:#eef2ea}.hiragana-cue p{margin:4px 0}
+.hiragana-reference{margin:20px 0;border:1px solid #d9ded6;border-radius:12px;padding:12px}
+.hiragana-reference summary{padding:4px 0;font-size:16px}.hiragana-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:16px}
+.hiragana-grid>div{text-align:center;padding:6px 2px;border-radius:8px;background:#eef2ea}.hiragana-grid strong{display:block;font-size:25px}.hiragana-grid span{display:block;font-size:14px}
+.compact-practice .hiragana-cue{padding:4px 10px;margin:4px 0 8px}.compact-practice .hiragana-large{font-size:28px!important}

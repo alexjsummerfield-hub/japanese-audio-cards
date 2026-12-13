@@ -1,6 +1,6 @@
 # Japanese audio cards
 
-Audio-first Japanese for travellers practice, with 137 cards across fourteen lessons from the supplied course handouts.
+Audio-first Japanese for travellers practice, with 177 cards across seventeen lessons from the supplied course handouts.
 
 ## Practice on iPhone
 
@@ -30,7 +30,7 @@ Settings offer an English voice chooser and preview using the voices Safari expo
 
 During autoplay, **Dim & lock screen** covers the page and blocks its controls without stopping speech. Dimming activates only when you tap its button. Tap once to wake the shield, then separately tap **Unlock controls**. It dims the page rather than adjusting hardware brightness. A supported browser is asked to keep the screen awake during playback; this can be refused by the device. Keep Safari visible: OS lock and background playback are not supported.
 
-The first two lessons teach basic numbers in short sequences (including alternative readings) and building larger numbers through 12,345. Models use explicit kana for predictable pronunciation.
+After the opening hiragana section, two lessons teach basic numbers in short sequences (including alternative readings) and building larger numbers through 12,345. Models use explicit kana for predictable pronunciation.
 
 ## Narrated introductions and phrase practice
 
@@ -39,3 +39,9 @@ The two number lessons and four counter lessons include **Listen to the lesson**
 Basic counting uses six grouped sequences instead of isolated 0–10 cards, followed by nine teen cards. Matching accepts kana, digits, kanji and mixed transcriptions of each sequence. The former standalone yes/no cards are replaced by natural replies, “Yes, please” and “No, I’m all right, thank you.” New IDs avoid inheriting mastery from the former single-word cards; old stored history is retained. Short functional greetings remain complete everyday utterances. Individual keyword buttons remain preparation aids, not dictation exercises.
 
 The system-default Australian preference is applied once on this upgrade; later explicit voice choices stay remembered. The browser can expose a different voice set from iOS Accessibility, so actual downloaded-voice availability still requires iPhone testing. See [the Web Speech voice documentation](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisUtterance/voice) for language-default behaviour.
+
+## Hiragana opening section
+
+Three lessons introduce 40 whole words of two or three Japanese sound beats, beginning with ゆき (yuki, snow). Preparation shows large hiragana, romaji and a sign-by-sign breakdown; Listen and repeat shows these aids before dictation. Recall and say keeps them hidden until revealing or checking the answer. Hiragana remains visible in the model and Autoplay for these lessons regardless of the general script setting; romaji can still be hidden.
+
+Whole-word audio uses the existing Japanese voice and speed. Normal kanji transcriptions such as 雪, 猫 and 駅 are accepted. Homophones can still confuse keyboard dictation, so manual acceptance remains available. The word set covers 45 basic signs; を is taught in a full request and included in the 46-sign reference chart. Narrated bilingual introductions accompany all three lessons. This is a reading introduction, with voiced marks and small kana left for a later step. Existing card IDs and learning history are preserved.
