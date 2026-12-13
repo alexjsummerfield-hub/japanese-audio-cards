@@ -8,15 +8,16 @@ if(state.settings.englishDefaultVersion!==1){state.settings.englishVoice='device
 // Keep the existing Slower preference when upgrading from the earlier 80% setting.
 if(state.settings.rate==='0.8')state.settings.rate='0.75';
 if(!['1','0.75','0.6'].includes(state.settings.rate))state.settings.rate='1';
-let selectedLesson=LESSONS.some(l=>l.id===state.settings.lesson)?state.settings.lesson:'hiragana-first';
+let selectedLesson=LESSONS.some(l=>l.id===state.settings.lesson)?state.settings.lesson:'hiragana-a';
 const synth=window.speechSynthesis;
 let session=[],index=0,mode='repeat',sessionId=0,results={},retryIds=new Set(),attempt=null,assisted=false,checked=false,active=false,token=0,timer=null;
+let hiraganaStepIndex=0,hiraganaSoundPlaying=false,singleHiraganaCard=null;
 let narrationPlaying=false,narrationIndex=0,narrationLesson=null;
 let autoplayQueue=[],autoplayPaused=false,autoplayCardComplete=false;
 function save(){try{localStorage.setItem(STORAGE,JSON.stringify(state));storageOK=true}catch{storageOK=false}updateSummary()}
 function lessonCards(){return selectedLesson==='all'?CARDS:CARDS.filter(c=>c.lesson===selectedLesson)}
 function updateSummary(){const due=lessonCards().filter(c=>Learning.isDue(state.records[c.id],Date.now())).length;$('reviewSummary').textContent=storageOK?(due?`${due} phrase${due===1?' is':'s are'} ready for recall review. `:'')+'Progress stays on this device.':'Storage unavailable: progress lasts only in this tab.'}
-function stop(){if(narrationPlaying){narrationPlaying=false;updateNarrationControls('Paused · Resume repeats this section.')}token++;clearTimeout(timer);timer=null;synth?.cancel()}
+function stop(){if(hiraganaSoundPlaying){hiraganaSoundPlaying=false;$('hiraganaHear').textContent='▶ Hear sound + word';$('hiraganaSoundStatus').textContent='Stopped'}if(narrationPlaying){narrationPlaying=false;updateNarrationControls('Paused · Resume repeats this section.')}token++;clearTimeout(timer);timer=null;synth?.cancel()}
 function voiceQuality(v){return /premium/i.test(v.name+' '+v.voiceURI)?2:/enhanced/i.test(v.name+' '+v.voiceURI)?1:0}
 function englishVoices(){return synth?synth.getVoices().filter(v=>/^en(?:-|$)/i.test(v.lang)):[]}
 function selectedEnglishVoice(){
@@ -48,7 +49,7 @@ function speak(text,lang,done=()=>{},t=token,rateOverride){
  utterance.onend=()=>{if(t===token)done()};utterance.onerror=()=>{if(t===token)audioFailure('Audio could not play. Tap Play to retry, or choose another voice in settings.')};
  synth.speak(utterance);
 }
-function audioFailure(message){if(narrationPlaying){stop();$('lessonAudioStatus').textContent=message;return}if(active&&mode==='autoplay'){pauseAutoplay();$('notice').textContent=message;return}$('notice').textContent=message;$('settingsStatus').textContent=message;$('stage').textContent='Audio unavailable · you can retry';$('response').disabled=false;$('check').disabled=false}
+function audioFailure(message){if(hiraganaSoundPlaying){stop();$('hiraganaSoundStatus').textContent=message;return}if(narrationPlaying){stop();$('lessonAudioStatus').textContent=message;return}if(active&&mode==='autoplay'){pauseAutoplay();$('notice').textContent=message;return}$('notice').textContent=message;$('settingsStatus').textContent=message;$('stage').textContent='Audio unavailable · you can retry';$('response').disabled=false;$('check').disabled=false}
 function focusAnswer(){
  if(!active||mode==='autoplay'||checked||$('settingsDialog').open)return;
  const field=$('response');
@@ -66,18 +67,18 @@ function playPrompt(includeJapanese=false){
   timer=setTimeout(()=>{
    timer=null;if(t!==token)return;
    assisted=true;$('stage').textContent='Listen to the Japanese model…';
-   speak(c.spoken||c.target,'ja-JP',ready,t);
+   speakHiraganaModel(c,ready,t);
   },500);
  },t);
 }
-function showModel(){const c=session[index];renderHiraganaCue(c,false);$('modelKanaParts').textContent=kanaBreakdown(c);$('modelKanaParts').hidden=c.type!=='hiragana-word'||!state.settings.romaji;$('modelLabel').textContent=mode==='autoplay'?'JAPANESE':'LISTEN & SAY IT AGAIN';$('model').hidden=false;$('romaji').textContent=c.romaji;$('romaji').hidden=!state.settings.romaji;$('script').textContent=c.target;$('script').hidden=!state.settings.script&&c.type!=='hiragana-word';$('script').classList.toggle('hiragana-large',c.type==='hiragana-word')}
+function showModel(){const c=session[index];renderHiraganaCue(c,false);$('modelKanaParts').textContent=kanaBreakdown(c);$('modelKanaParts').hidden=c.type!=='hiragana-step'||!state.settings.romaji;$('modelLabel').textContent=mode==='autoplay'?'JAPANESE':'LISTEN & SAY IT AGAIN';$('model').hidden=false;$('romaji').textContent=c.romaji;$('romaji').hidden=!state.settings.romaji;renderFocusedWord($('script'),c);$('modelKanaFocus').textContent=c.focusKana?'Focus: '+c.focusKana+' ('+c.focusRomaji+')':'';$('modelKanaFocus').hidden=!c.focusKana;$('script').hidden=!state.settings.script&&c.type!=='hiragana-step';$('script').classList.toggle('hiragana-large',c.type==='hiragana-step')}
 function playModel(){
  if(!active)return;stop();$('response').blur();assisted=true;showModel();const t=token;$('stage').textContent='Preparing Japanese audio…';
- timer=setTimeout(()=>{timer=null;if(t!==token)return;$('stage').textContent='Listen and say it again';speak(session[index].spoken||session[index].target,'ja-JP',()=>{$('stage').textContent='Ready · Next when you are'},t)},Number(state.settings.delay));
+ timer=setTimeout(()=>{timer=null;if(t!==token)return;$('stage').textContent='Listen and say it again';speakHiraganaModel(session[index],()=>{$('stage').textContent='Ready · Next when you are'},t)},Number(state.settings.delay));
 }
 function orderCards(){
  const shuffled=[...lessonCards()];
- for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}
+ for(let i=(mode==='repeat'&&selectedLesson.startsWith('hiragana-'))?0:shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]]}
  if(mode==='recall')shuffled.sort((a,b)=>Number(Learning.isDue(state.records[b.id],Date.now()))-Number(Learning.isDue(state.records[a.id],Date.now())));
  return $('length').value==='all'?shuffled:shuffled.slice(0,Number($('length').value));
 }
@@ -116,7 +117,7 @@ function playAutoplayCard(){
   },t);
  }
  $('stage').textContent='Listen to the English prompt…';
- speak(c.prompt,'en',()=>{timer=setTimeout(()=>{timer=null;japanese(1)},500)},t);
+ speak(c.prompt,'en',()=>{timer=setTimeout(()=>{timer=null;if(c.type==='hiragana-step'){speak(c.focusKana,'ja-JP',()=>{timer=setTimeout(()=>{timer=null;japanese(1)},650)},t)}else japanese(1)},500)},t);
 }
 function pauseAutoplay(message){
  if(!active||mode!=='autoplay')return;
@@ -135,8 +136,9 @@ function finishAutoplay(){
  $('completionNote').textContent='One pass in lesson order, followed by two shuffled passes. Japanese played twice per phrase on the first pass and once on later passes. Listening does not change your recall review scores.';
  $('complete').focus();updateSummary();
 }
-function start(){
- Pocket.clear();stop();mode=$('mode').value;Pocket.sync();if(mode==='autoplay'){startAutoplay();return}document.body.classList.remove('autoplay-mode');$('autoplayStatus').hidden=true;sessionId=++state.sessionNumber;session=orderCards();index=0;results={};retryIds=new Set();active=true;
+function start(onlyCard){
+ singleHiraganaCard=onlyCard?.type==='hiragana-step'?onlyCard:null;
+ Pocket.clear();stop();mode=singleHiraganaCard?'repeat':$('mode').value;Pocket.sync();if(mode==='autoplay'){startAutoplay();return}document.body.classList.remove('autoplay-mode');$('autoplayStatus').hidden=true;sessionId=++state.sessionNumber;session=singleHiraganaCard?[singleHiraganaCard]:orderCards();index=0;results={};retryIds=new Set();active=true;
  $('setup').hidden=true;$('complete').hidden=true;$('practice').hidden=false;document.body.classList.add('practising');save();showCard();focusAnswer();playPrompt(mode==='repeat');
 }
 function showCard(){
@@ -222,17 +224,57 @@ function applyLesson(){
  stop();
  const lesson=LESSONS.find(l=>l.id===selectedLesson),pool=lessonCards();
  $('lessonTitle').textContent=lesson?lesson.title:'Mixed revision';
- $('lessonDescription').textContent=lesson?lesson.description:'Practise phrases from all seventeen lessons.';
+ $('lessonDescription').textContent=lesson?lesson.description:'Practise phrases from all twenty-four lessons.';
  $('lessonNumber').textContent=lesson?String(LESSONS.indexOf(lesson)+1).padStart(2,'0'):'↻';
  $('preparationCount').textContent=pool.length+' phrases';
  const allOption=Array.from($('length').options||[]).find(o=>o.value==='all');
  if(allOption)allOption.textContent='All '+pool.length+' phrases';
- state.settings.lesson=selectedLesson;save();renderGuide();renderLessonAudio();renderPreparation();
+ state.settings.lesson=selectedLesson;save();renderGuide();renderLessonAudio();renderPreparation();renderHiraganaLesson();
 }
+function renderFocusedWord(element,c){
+ element.replaceChildren();if(!c)return;
+ if(!c.focusKana){element.textContent=c.target;return}
+ [...c.kana].forEach((sign,i)=>{const part=document.createElement(i===c.focusIndex?'mark':'span');part.textContent=sign;element.append(part)});
+}
+function currentHiraganaStep(){return lessonCards().filter(c=>c.type==='hiragana-step')[hiraganaStepIndex]}
+function renderHiraganaLesson(){
+ const steps=lessonCards().filter(c=>c.type==='hiragana-step'),isRow=selectedLesson.startsWith('hiragana-')&&steps.length>0;
+ document.body.classList.toggle('hiragana-learning',isRow);$('hiraganaLesson').hidden=!isRow;$('preparation').hidden=isRow;$('hiraganaLookup').hidden=!isRow;
+ if(!isRow)return;
+ hiraganaStepIndex=Math.max(0,Math.min(steps.length-1,Number(state.settings.hiraganaSteps?.[selectedLesson])||0));
+ $('hiraganaLookup').replaceChildren();renderHiraganaReference($('hiraganaLookup'));renderHiraganaStep();
+}
+function renderHiraganaStep(){
+ const steps=lessonCards().filter(c=>c.type==='hiragana-step'),c=steps[hiraganaStepIndex];if(!c)return;
+ $('hiraganaStepProgress').textContent='Sound '+(hiraganaStepIndex+1)+' of '+steps.length;
+ $('hiraganaFocusReading').hidden=!state.settings.romaji;$('hiraganaExampleReading').hidden=!state.settings.romaji;$('hiraganaFocus').textContent=c.focusKana;$('hiraganaFocusReading').textContent=c.focusRomaji;
+ renderFocusedWord($('hiraganaExample'),c);$('hiraganaExampleReading').textContent=c.romaji;$('hiraganaExampleMeaning').textContent=c.prompt;
+ $('hiraganaSoundStatus').textContent='';$('hiraganaHear').textContent='▶ Hear sound + word';
+ $('hiraganaPrev').disabled=hiraganaStepIndex===0;
+ const rows=LESSONS.filter(l=>l.id.startsWith('hiragana-'));
+ $('hiraganaNext').textContent=hiraganaStepIndex<steps.length-1?'Next sound →':selectedLesson===rows[rows.length-1].id?'Next: counting →':'Next row →';
+}
+function moveHiraganaStep(direction){
+ stop();const steps=lessonCards().filter(c=>c.type==='hiragana-step');
+ if(direction>0&&hiraganaStepIndex===steps.length-1){const position=LESSONS.findIndex(l=>l.id===selectedLesson);selectedLesson=LESSONS[position+1].id;$('lesson').value=selectedLesson;applyLesson();return}
+ hiraganaStepIndex=Math.max(0,Math.min(steps.length-1,hiraganaStepIndex+direction));
+ state.settings.hiraganaSteps={...state.settings.hiraganaSteps,[selectedLesson]:hiraganaStepIndex};save();renderHiraganaStep();
+}
+function speakHiraganaModel(c,done=()=>{},t=token){
+ if(c.type!=='hiragana-step'){speak(c.spoken||c.target,'ja-JP',done,t);return}
+ speak(c.focusKana,'ja-JP',()=>{timer=setTimeout(()=>{timer=null;if(t===token)speak(c.spoken,'ja-JP',done,t)},650)},t);
+}
+$('hiraganaHear').onclick=()=>{
+ if(hiraganaSoundPlaying){stop();return}stop();const c=currentHiraganaStep();if(!c)return;
+ hiraganaSoundPlaying=true;$('hiraganaHear').textContent='■ Stop';$('hiraganaSoundStatus').textContent='Sound → example word';
+ speakHiraganaModel(c,()=>{hiraganaSoundPlaying=false;$('hiraganaHear').textContent='▶ Hear sound + word';$('hiraganaSoundStatus').textContent='Now say the whole example word.'});
+};
+$('hiraganaPrev').onclick=()=>moveHiraganaStep(-1);$('hiraganaNext').onclick=()=>moveHiraganaStep(1);
+$('hiraganaPractise').onclick=()=>start(currentHiraganaStep());
 function kanaBreakdown(c){return (c.kanaParts||[]).map(p=>p.kana+' ('+p.romaji+')').join(' · ')}
 function renderHiraganaCue(c,visible){
- const show=c.type==='hiragana-word'&&visible;$('hiraganaCue').hidden=!show;
- $('hiraganaCueWord').textContent=show?c.kana:'';$('hiraganaCueReading').textContent=show?c.romaji:'';
+ const show=c.type==='hiragana-step'&&visible;$('hiraganaCue').hidden=!show;
+ renderFocusedWord($('hiraganaCueWord'),show?c:null);$('hiraganaCueFocus').textContent=show?'Focus: '+c.focusKana+' ('+c.focusRomaji+')':'';$('hiraganaCueReading').textContent=show?c.romaji:'';
  $('hiraganaCueParts').textContent=show?kanaBreakdown(c):'';
  $('hiraganaCueReading').hidden=!state.settings.romaji;$('hiraganaCueParts').hidden=!state.settings.romaji;
 }
@@ -257,7 +299,7 @@ function updateNarrationControls(message){
 }
 function renderLessonAudio(){
  const parts=LESSON_AUDIO[selectedLesson]||[];
- $('lessonAudio').hidden=!parts.length;
+ $('lessonAudio').hidden=!parts.length;$('lessonAudioDetails').hidden=!parts.length;$('lessonAudioDetails').open=!selectedLesson.startsWith('hiragana-');
  if(narrationLesson!==selectedLesson){narrationLesson=null;narrationIndex=0;$('lessonAudioCurrent').textContent='';}
  updateNarrationControls('English explanations · Japanese examples');
 }
@@ -290,9 +332,9 @@ function renderPreparation(){
   const reading=document.createElement('p');reading.className='reading';reading.textContent=c.romaji;reading.hidden=!state.settings.romaji;
   const button=document.createElement('button');button.className='phrase-play';button.textContent='▶';button.setAttribute('aria-label','Hear Japanese: '+c.prompt);
   button.onclick=()=>{stop();$('settingsStatus').textContent='';speak(c.spoken||c.target,'ja-JP')};
-  if(c.type==='hiragana-word'){const kana=document.createElement('p');kana.className='hiragana-large';kana.lang='ja';kana.textContent=c.kana;row.append(kana)}
+  if(c.type==='hiragana-step'){const kana=document.createElement('p');kana.className='hiragana-large';kana.lang='ja';kana.textContent=c.kana;row.append(kana)}
   row.append(meaning,reading,button);
-  if(c.type==='hiragana-word'){const parts=document.createElement('p');parts.className='kana-breakdown';parts.textContent=kanaBreakdown(c);parts.hidden=!state.settings.romaji;row.append(parts);const note=document.createElement('p');note.className='preparation-context';note.textContent=c.note;row.append(note);$('phraseList').append(row);return}
+  if(c.type==='hiragana-step'){const parts=document.createElement('p');parts.className='kana-breakdown';parts.textContent=kanaBreakdown(c);parts.hidden=!state.settings.romaji;row.append(parts);const note=document.createElement('p');note.className='preparation-context';note.textContent=c.note;row.append(note);$('phraseList').append(row);return}
   const keywords=document.createElement('div');keywords.className='phrase-keywords';
   const label=document.createElement('p');label.className='keyword-label';label.textContent='Words to notice';keywords.append(label);
   c.keywords.forEach(word=>{
@@ -310,7 +352,7 @@ function renderPreparation(){
 $('lesson').replaceChildren(...LESSONS.map((l,i)=>new Option(String(i+1).padStart(2,'0')+' · '+l.title,l.id)),new Option('All lessons · mixed revision','all'));
 $('lesson').value=selectedLesson;
 $('lesson').onchange=()=>{selectedLesson=$('lesson').value;applyLesson()};
-$('start').onclick=start;$('again').onclick=start;$('backToLesson').onclick=back;$('back').onclick=back;$('play').onclick=()=>{focusAnswer();playPrompt()};$('next').onclick=next;
+$('start').onclick=start;$('again').onclick=()=>start(singleHiraganaCard);$('backToLesson').onclick=back;$('back').onclick=back;$('play').onclick=()=>{focusAnswer();playPrompt()};$('next').onclick=next;
 $('answerForm').onsubmit=checkAnswer;$('response').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();if(!e.repeat)checkAnswer(e)}};
 $('accept').onclick=acceptAnswer;$('tryAgain').onclick=tryAgain;
 $('reveal').onclick=()=>{if(mode==='recall'&&!checked){state.records[session[index].id]=Learning.rate(state.records[session[index].id],'assisted',Date.now(),sessionId);save()}playModel();$('model').scrollIntoView({block:'nearest'})};
@@ -320,7 +362,7 @@ $('compareSpeed').onclick=()=>{stop();const t=token,rate=state.settings.rate==='
 $('previewVoice').onclick=()=>{stop();$('settingsStatus').textContent='Playing voice sample…';speak(CARDS.find(c=>c.id==='hotel-04').target,'ja-JP',()=>{$('settingsStatus').textContent='Sample finished.'})};
 for(const [id,key] of [['voice','voice'],['englishVoice','englishVoice'],['rate','rate'],['delay','delay'],['showRomaji','romaji'],['showScript','script']]){
  const element=$(id);if(element.type==='checkbox')element.checked=state.settings[key];else if(id!=='voice')element.value=state.settings[key];
- element.onchange=()=>{state.settings[key]=element.type==='checkbox'?element.checked:element.value;save();renderPreparation();if(active&&!$('model').hidden)showModel();else if(active&&mode!=='autoplay')renderHiraganaCue(session[index],mode==='repeat');if(id==='rate'||id==='voice')$('previewVoice').click();if(id==='englishVoice'){refreshVoices();$('previewEnglishVoice').click()}};
+ element.onchange=()=>{state.settings[key]=element.type==='checkbox'?element.checked:element.value;save();renderPreparation();$('hiraganaFocusReading').hidden=!state.settings.romaji;$('hiraganaExampleReading').hidden=!state.settings.romaji;if(active&&!$('model').hidden)showModel();else if(active&&mode!=='autoplay')renderHiraganaCue(session[index],mode==='repeat');if(id==='rate'||id==='voice')$('previewVoice').click();if(id==='englishVoice'){refreshVoices();$('previewEnglishVoice').click()}};
 }
 function updateMode(){
  const selected=$('mode').value,isAutoplay=selected==='autoplay';

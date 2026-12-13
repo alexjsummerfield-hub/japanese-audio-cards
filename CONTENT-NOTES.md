@@ -1,6 +1,6 @@
 # Course content notes
 
-177 cards in 17 lessons, based on five supplied course PDFs. The original seven hotel IDs and models are retained. Every card has a source key, romaji, kana and contextual keyword glosses.
+183 cards in 24 lessons, based on five supplied course PDFs. The original seven hotel IDs and models are retained. Every card has a source key, romaji, kana and contextual keyword glosses.
 
 ## Sources
 
@@ -51,10 +51,12 @@ The six introductory number/counter lessons now have authored bilingual listenin
 
 Basic 0–10 cards are replaced by three counting groups and three alternative-reading groups. Each group contains at least three numbers, allowing dictation to hear a sequence rather than a single short sound. The nine teen cards and larger-number cards remain individual. New grouped IDs leave old single-number history untouched. The two bare yes/no cards become complete short replies with new IDs. Other short functional phrases, such as greetings and polite thanks, remain natural complete utterances.
 
-## Hiragana supplement
+## Hiragana supplement, revised to one sound per step
 
-40 authored whole-word cards in three new opening lessons introduce basic hiragana alongside romaji and sound-part breakdowns. All words have two or three Japanese morae (sound beats); this is not a claim that Japanese morae always equal English syllables. The supplied traveller PDFs are not the source of this new vocabulary supplement. No handout images are republished.
+The first word-list version has been replaced by 46 focused basic-sign steps across ten row lessons. The order follows the standard hiragana chart, ending with wa, the particle を (pronounced o), and ん. Each step has a focus sign, its index inside a complete example word, kana speech, romaji, a sound-part breakdown and reviewed kanji dictation variants. This is authored supplementary teaching material, not copied from the traveller PDFs.
 
-The set includes ゆき/snow, ねこ/cat, いぬ/dog, えき/station, へや/room and くるま/car. Each has explicit kana speech and ordinary kanji dictation variants. Homophones are not accepted indiscriminately; for example, 雪 is accepted for ゆき, while ゆうき/勇気 is rejected. The cards cover 45 of 46 basic signs. The remaining を is shown in the reference and taught in the request すしをください, rather than as a standalone dictation exercise. All three lessons have explicitly tagged English/Japanese narration. Existing cards and history are retained.
+The examples begin あ/あか (red), い/いぬ (dog), う/うし (cow), え/えき (station), お/おと (sound), and か/かさ (umbrella). Most examples begin with the new sign. Familiar useful words are reused where appropriate: まめ for め, さくら for ら, くるま for る, and ふくろ for ろ. Other signs are explicitly previews rather than prerequisites. The sound is an audio model, while dictation checks the full example word; isolated signs are not scored.
 
-References consulted: [Japan Foundation Marugoto hiragana chart](https://marugoto.jpf.go.jp/assets/docs/download/starter_a/MarugotoStarterWordbook_FR.pdf#page=84) and [MEXT word-based kana learning material](https://www.mext.go.jp/a_menu/nihongo_kyoiku/kyoiku/seikatsusha/h25_nihongo_program_a/pdf/a_8.pdf#page=13). The examples and progression are authored for this app, not copied from those teaching sheets.
+The final particle is taught in すしをください; ん is learned through みかん. Optional spoken overviews retain explicit English/Japanese voice boundaries. The full chart is collapsed by default. Existing non-hiragana content and learning history are unchanged; retired word-list IDs stay in local storage while the revised sequence uses new IDs.
+
+References consulted: [Japan Foundation Marugoto hiragana chart](https://marugoto.jpf.go.jp/assets/docs/download/starter_a/MarugotoStarterWordbook_FR.pdf#page=84) and [MEXT word-based kana learning material](https://www.mext.go.jp/a_menu/nihongo_kyoiku/kyoiku/seikatsusha/h25_nihongo_program_a/pdf/a_8.pdf#page=13). Examples and progression are authored for this app.

@@ -1,26 +1,82 @@
 'use strict';
-// Authored hiragana supplement: short whole words with normal dictation spellings accepted.
+// One focused basic sound per step; dictate the whole example word.
 LESSONS.unshift(...[
   {
-    "id": "hiragana-first",
-    "title": "Hiragana · first words",
-    "description": "Start with snow, cats and everyday two-sound words.",
+    "id": "hiragana-a",
+    "title": "Hiragana 1 · a i u e o",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
     "sources": [
       "hiragana-supplement"
     ]
   },
   {
-    "id": "hiragana-travel",
-    "title": "Hiragana · more everyday words",
-    "description": "Read signs through short words for places, things and seasons.",
+    "id": "hiragana-k",
+    "title": "Hiragana 2 · ka ki ku ke ko",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
     "sources": [
       "hiragana-supplement"
     ]
   },
   {
-    "id": "hiragana-more",
-    "title": "Hiragana · complete the basic sounds",
-    "description": "Meet the remaining basic signs in two- and three-beat words.",
+    "id": "hiragana-s",
+    "title": "Hiragana 3 · sa shi su se so",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
+    "sources": [
+      "hiragana-supplement"
+    ]
+  },
+  {
+    "id": "hiragana-t",
+    "title": "Hiragana 4 · ta chi tsu te to",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
+    "sources": [
+      "hiragana-supplement"
+    ]
+  },
+  {
+    "id": "hiragana-n",
+    "title": "Hiragana 5 · na ni nu ne no",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
+    "sources": [
+      "hiragana-supplement"
+    ]
+  },
+  {
+    "id": "hiragana-h",
+    "title": "Hiragana 6 · ha hi fu he ho",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
+    "sources": [
+      "hiragana-supplement"
+    ]
+  },
+  {
+    "id": "hiragana-m",
+    "title": "Hiragana 7 · ma mi mu me mo",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
+    "sources": [
+      "hiragana-supplement"
+    ]
+  },
+  {
+    "id": "hiragana-y",
+    "title": "Hiragana 8 · ya yu yo",
+    "description": "3 sounds, introduced one at a time. Focus on just the highlighted sign.",
+    "sources": [
+      "hiragana-supplement"
+    ]
+  },
+  {
+    "id": "hiragana-r",
+    "title": "Hiragana 9 · ra ri ru re ro",
+    "description": "5 sounds, introduced one at a time. Focus on just the highlighted sign.",
+    "sources": [
+      "hiragana-supplement"
+    ]
+  },
+  {
+    "id": "hiragana-w",
+    "title": "Hiragana 10 · wa o n",
+    "description": "3 sounds, introduced one at a time. Focus on just the highlighted sign.",
     "sources": [
       "hiragana-supplement"
     ]
@@ -28,235 +84,16 @@ LESSONS.unshift(...[
 ]);
 CARDS.unshift(...[
   {
-    "id": "hiragana-first-01",
-    "lesson": "hiragana-first",
-    "prompt": "Snow.",
-    "target": "ゆき",
-    "kana": "ゆき",
-    "spoken": "ゆき",
-    "romaji": "yuki.",
-    "kanaParts": [
-      {
-        "kana": "ゆ",
-        "romaji": "yu"
-      },
-      {
-        "kana": "き",
-        "romaji": "ki"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "ゆき",
-        "romaji": "yuki",
-        "meaning": "snow"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation. Keep it short: yu-ki, not yū-ki.",
-    "accepted": [
-      "雪"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-02",
-    "lesson": "hiragana-first",
-    "prompt": "Cat.",
-    "target": "ねこ",
-    "kana": "ねこ",
-    "spoken": "ねこ",
-    "romaji": "neko.",
-    "kanaParts": [
-      {
-        "kana": "ね",
-        "romaji": "ne"
-      },
-      {
-        "kana": "こ",
-        "romaji": "ko"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "ねこ",
-        "romaji": "neko",
-        "meaning": "cat"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "猫"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-03",
-    "lesson": "hiragana-first",
-    "prompt": "Dog.",
-    "target": "いぬ",
-    "kana": "いぬ",
-    "spoken": "いぬ",
-    "romaji": "inu.",
-    "kanaParts": [
-      {
-        "kana": "い",
-        "romaji": "i"
-      },
-      {
-        "kana": "ぬ",
-        "romaji": "nu"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "いぬ",
-        "romaji": "inu",
-        "meaning": "dog"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "犬"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-04",
-    "lesson": "hiragana-first",
-    "prompt": "Cow.",
-    "target": "うし",
-    "kana": "うし",
-    "spoken": "うし",
-    "romaji": "ushi.",
-    "kanaParts": [
-      {
-        "kana": "う",
-        "romaji": "u"
-      },
-      {
-        "kana": "し",
-        "romaji": "shi"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "うし",
-        "romaji": "ushi",
-        "meaning": "cow"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "牛"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-05",
-    "lesson": "hiragana-first",
-    "prompt": "House.",
-    "target": "いえ",
-    "kana": "いえ",
-    "spoken": "いえ",
-    "romaji": "ie.",
-    "kanaParts": [
-      {
-        "kana": "い",
-        "romaji": "i"
-      },
-      {
-        "kana": "え",
-        "romaji": "e"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "いえ",
-        "romaji": "ie",
-        "meaning": "house"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "家"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-06",
-    "lesson": "hiragana-first",
-    "prompt": "Blue.",
-    "target": "あお",
-    "kana": "あお",
-    "spoken": "あお",
-    "romaji": "ao.",
-    "kanaParts": [
-      {
-        "kana": "あ",
-        "romaji": "a"
-      },
-      {
-        "kana": "お",
-        "romaji": "o"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "あお",
-        "romaji": "ao",
-        "meaning": "blue"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "青"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-07",
-    "lesson": "hiragana-first",
+    "id": "hiragana-sound-a",
+    "lesson": "hiragana-a",
     "prompt": "Red.",
     "target": "あか",
     "kana": "あか",
     "spoken": "あか",
     "romaji": "aka.",
+    "focusKana": "あ",
+    "focusRomaji": "a",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "あ",
@@ -274,7 +111,7 @@ CARDS.unshift(...[
         "meaning": "red"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on あ (a). Say the whole example word for dictation.",
     "accepted": [
       "赤"
     ],
@@ -282,18 +119,101 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-first"
+      "hiragana-a"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-first-08",
-    "lesson": "hiragana-first",
+    "id": "hiragana-sound-i",
+    "lesson": "hiragana-a",
+    "prompt": "Dog.",
+    "target": "いぬ",
+    "kana": "いぬ",
+    "spoken": "いぬ",
+    "romaji": "inu.",
+    "focusKana": "い",
+    "focusRomaji": "i",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "い",
+        "romaji": "i"
+      },
+      {
+        "kana": "ぬ",
+        "romaji": "nu"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "いぬ",
+        "romaji": "inu",
+        "meaning": "dog"
+      }
+    ],
+    "note": "Focus on い (i). Say the whole example word for dictation.",
+    "accepted": [
+      "犬"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-a"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-u",
+    "lesson": "hiragana-a",
+    "prompt": "Cow.",
+    "target": "うし",
+    "kana": "うし",
+    "spoken": "うし",
+    "romaji": "ushi.",
+    "focusKana": "う",
+    "focusRomaji": "u",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "う",
+        "romaji": "u"
+      },
+      {
+        "kana": "し",
+        "romaji": "shi"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "うし",
+        "romaji": "ushi",
+        "meaning": "cow"
+      }
+    ],
+    "note": "Focus on う (u). Say the whole example word for dictation.",
+    "accepted": [
+      "牛"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-a"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-e",
+    "lesson": "hiragana-a",
     "prompt": "Station.",
     "target": "えき",
     "kana": "えき",
     "spoken": "えき",
     "romaji": "eki.",
+    "focusKana": "え",
+    "focusRomaji": "e",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "え",
@@ -311,7 +231,7 @@ CARDS.unshift(...[
         "meaning": "station"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on え (e). Say the whole example word for dictation.",
     "accepted": [
       "駅"
     ],
@@ -319,18 +239,61 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-first"
+      "hiragana-a"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-first-09",
-    "lesson": "hiragana-first",
+    "id": "hiragana-sound-o",
+    "lesson": "hiragana-a",
+    "prompt": "Sound.",
+    "target": "おと",
+    "kana": "おと",
+    "spoken": "おと",
+    "romaji": "oto.",
+    "focusKana": "お",
+    "focusRomaji": "o",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "お",
+        "romaji": "o"
+      },
+      {
+        "kana": "と",
+        "romaji": "to"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "おと",
+        "romaji": "oto",
+        "meaning": "sound"
+      }
+    ],
+    "note": "Focus on お (o). Say the whole example word for dictation.",
+    "accepted": [
+      "音"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-a"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-ka",
+    "lesson": "hiragana-k",
     "prompt": "Umbrella.",
     "target": "かさ",
     "kana": "かさ",
     "spoken": "かさ",
     "romaji": "kasa.",
+    "focusKana": "か",
+    "focusRomaji": "ka",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "か",
@@ -348,7 +311,7 @@ CARDS.unshift(...[
         "meaning": "umbrella"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on か (ka). Say the whole example word for dictation.",
     "accepted": [
       "傘"
     ],
@@ -356,168 +319,65 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-first"
+      "hiragana-k"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-first-10",
-    "lesson": "hiragana-first",
-    "prompt": "Sushi.",
-    "target": "すし",
-    "kana": "すし",
-    "spoken": "すし",
-    "romaji": "sushi.",
+    "id": "hiragana-sound-ki",
+    "lesson": "hiragana-k",
+    "prompt": "Kimono.",
+    "target": "きもの",
+    "kana": "きもの",
+    "spoken": "きもの",
+    "romaji": "kimono.",
+    "focusKana": "き",
+    "focusRomaji": "ki",
+    "focusIndex": 0,
     "kanaParts": [
       {
-        "kana": "す",
-        "romaji": "su"
+        "kana": "き",
+        "romaji": "ki"
       },
       {
-        "kana": "し",
-        "romaji": "shi"
+        "kana": "も",
+        "romaji": "mo"
+      },
+      {
+        "kana": "の",
+        "romaji": "no"
       }
     ],
     "keywords": [
       {
-        "ja": "すし",
-        "romaji": "sushi",
-        "meaning": "sushi"
+        "ja": "きもの",
+        "romaji": "kimono",
+        "meaning": "kimono"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on き (ki). Say the whole example word for dictation.",
     "accepted": [
-      "寿司",
-      "鮨"
+      "着物"
     ],
     "source": "hiragana-supplement",
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-first"
+      "hiragana-k"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-first-11",
-    "lesson": "hiragana-first",
-    "prompt": "Salt.",
-    "target": "しお",
-    "kana": "しお",
-    "spoken": "しお",
-    "romaji": "shio.",
-    "kanaParts": [
-      {
-        "kana": "し",
-        "romaji": "shi"
-      },
-      {
-        "kana": "お",
-        "romaji": "o"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "しお",
-        "romaji": "shio",
-        "meaning": "salt"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "塩"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-12",
-    "lesson": "hiragana-first",
-    "prompt": "Sky.",
-    "target": "そら",
-    "kana": "そら",
-    "spoken": "そら",
-    "romaji": "sora.",
-    "kanaParts": [
-      {
-        "kana": "そ",
-        "romaji": "so"
-      },
-      {
-        "kana": "ら",
-        "romaji": "ra"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "そら",
-        "romaji": "sora",
-        "meaning": "sky"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "空"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-13",
-    "lesson": "hiragana-first",
-    "prompt": "Foot / leg.",
-    "target": "あし",
-    "kana": "あし",
-    "spoken": "あし",
-    "romaji": "ashi.",
-    "kanaParts": [
-      {
-        "kana": "あ",
-        "romaji": "a"
-      },
-      {
-        "kana": "し",
-        "romaji": "shi"
-      }
-    ],
-    "keywords": [
-      {
-        "ja": "あし",
-        "romaji": "ashi",
-        "meaning": "foot / leg"
-      }
-    ],
-    "note": "Read each sign, then say the whole word in one dictation.",
-    "accepted": [
-      "足",
-      "脚"
-    ],
-    "source": "hiragana-supplement",
-    "example": "",
-    "grammar": [],
-    "targets": [
-      "hiragana-first"
-    ],
-    "type": "hiragana-word"
-  },
-  {
-    "id": "hiragana-first-14",
-    "lesson": "hiragana-first",
+    "id": "hiragana-sound-ku",
+    "lesson": "hiragana-k",
     "prompt": "Shoes.",
     "target": "くつ",
     "kana": "くつ",
     "spoken": "くつ",
     "romaji": "kutsu.",
+    "focusKana": "く",
+    "focusRomaji": "ku",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "く",
@@ -535,7 +395,7 @@ CARDS.unshift(...[
         "meaning": "shoes"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on く (ku). Say the whole example word for dictation.",
     "accepted": [
       "靴"
     ],
@@ -543,18 +403,230 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-first"
+      "hiragana-k"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-first-15",
-    "lesson": "hiragana-first",
+    "id": "hiragana-sound-ke",
+    "lesson": "hiragana-k",
+    "prompt": "Smoke.",
+    "target": "けむり",
+    "kana": "けむり",
+    "spoken": "けむり",
+    "romaji": "kemuri.",
+    "focusKana": "け",
+    "focusRomaji": "ke",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "け",
+        "romaji": "ke"
+      },
+      {
+        "kana": "む",
+        "romaji": "mu"
+      },
+      {
+        "kana": "り",
+        "romaji": "ri"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "けむり",
+        "romaji": "kemuri",
+        "meaning": "smoke"
+      }
+    ],
+    "note": "Focus on け (ke). Say the whole example word for dictation.",
+    "accepted": [
+      "煙"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-k"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-ko",
+    "lesson": "hiragana-k",
+    "prompt": "Voice.",
+    "target": "こえ",
+    "kana": "こえ",
+    "spoken": "こえ",
+    "romaji": "koe.",
+    "focusKana": "こ",
+    "focusRomaji": "ko",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "こ",
+        "romaji": "ko"
+      },
+      {
+        "kana": "え",
+        "romaji": "e"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "こえ",
+        "romaji": "koe",
+        "meaning": "voice"
+      }
+    ],
+    "note": "Focus on こ (ko). Say the whole example word for dictation.",
+    "accepted": [
+      "声"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-k"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-sa",
+    "lesson": "hiragana-s",
+    "prompt": "Fish.",
+    "target": "さかな",
+    "kana": "さかな",
+    "spoken": "さかな",
+    "romaji": "sakana.",
+    "focusKana": "さ",
+    "focusRomaji": "sa",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "さ",
+        "romaji": "sa"
+      },
+      {
+        "kana": "か",
+        "romaji": "ka"
+      },
+      {
+        "kana": "な",
+        "romaji": "na"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "さかな",
+        "romaji": "sakana",
+        "meaning": "fish"
+      }
+    ],
+    "note": "Focus on さ (sa). Say the whole example word for dictation.",
+    "accepted": [
+      "魚"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-s"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-shi",
+    "lesson": "hiragana-s",
+    "prompt": "Salt.",
+    "target": "しお",
+    "kana": "しお",
+    "spoken": "しお",
+    "romaji": "shio.",
+    "focusKana": "し",
+    "focusRomaji": "shi",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "し",
+        "romaji": "shi"
+      },
+      {
+        "kana": "お",
+        "romaji": "o"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "しお",
+        "romaji": "shio",
+        "meaning": "salt"
+      }
+    ],
+    "note": "Focus on し (shi). Say the whole example word for dictation.",
+    "accepted": [
+      "塩"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-s"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-su",
+    "lesson": "hiragana-s",
+    "prompt": "Sushi.",
+    "target": "すし",
+    "kana": "すし",
+    "spoken": "すし",
+    "romaji": "sushi.",
+    "focusKana": "す",
+    "focusRomaji": "su",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "す",
+        "romaji": "su"
+      },
+      {
+        "kana": "し",
+        "romaji": "shi"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "すし",
+        "romaji": "sushi",
+        "meaning": "sushi"
+      }
+    ],
+    "note": "Focus on す (su). Say the whole example word for dictation.",
+    "accepted": [
+      "寿司",
+      "鮨"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-s"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-se",
+    "lesson": "hiragana-s",
     "prompt": "Cicada.",
     "target": "せみ",
     "kana": "せみ",
     "spoken": "せみ",
     "romaji": "semi.",
+    "focusKana": "せ",
+    "focusRomaji": "se",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "せ",
@@ -572,7 +644,7 @@ CARDS.unshift(...[
         "meaning": "cicada"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on せ (se). Say the whole example word for dictation.",
     "accepted": [
       "蝉",
       "蟬"
@@ -581,18 +653,61 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-first"
+      "hiragana-s"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-01",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-so",
+    "lesson": "hiragana-s",
+    "prompt": "Sky.",
+    "target": "そら",
+    "kana": "そら",
+    "spoken": "そら",
+    "romaji": "sora.",
+    "focusKana": "そ",
+    "focusRomaji": "so",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "そ",
+        "romaji": "so"
+      },
+      {
+        "kana": "ら",
+        "romaji": "ra"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "そら",
+        "romaji": "sora",
+        "meaning": "sky"
+      }
+    ],
+    "note": "Focus on そ (so). Say the whole example word for dictation.",
+    "accepted": [
+      "空"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-s"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-ta",
+    "lesson": "hiragana-t",
     "prompt": "Expensive.",
     "target": "たかい",
     "kana": "たかい",
     "spoken": "たかい",
     "romaji": "takai.",
+    "focusKana": "た",
+    "focusRomaji": "ta",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "た",
@@ -614,7 +729,7 @@ CARDS.unshift(...[
         "meaning": "expensive"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on た (ta). Say the whole example word for dictation.",
     "accepted": [
       "高い"
     ],
@@ -622,18 +737,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-t"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-02",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-chi",
+    "lesson": "hiragana-t",
     "prompt": "Nearby.",
     "target": "ちかい",
     "kana": "ちかい",
     "spoken": "ちかい",
     "romaji": "chikai.",
+    "focusKana": "ち",
+    "focusRomaji": "chi",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "ち",
@@ -655,7 +773,7 @@ CARDS.unshift(...[
         "meaning": "nearby"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on ち (chi). Say the whole example word for dictation.",
     "accepted": [
       "近い"
     ],
@@ -663,18 +781,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-t"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-03",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-tsu",
+    "lesson": "hiragana-t",
     "prompt": "Moon.",
     "target": "つき",
     "kana": "つき",
     "spoken": "つき",
     "romaji": "tsuki.",
+    "focusKana": "つ",
+    "focusRomaji": "tsu",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "つ",
@@ -692,7 +813,7 @@ CARDS.unshift(...[
         "meaning": "moon"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on つ (tsu). Say the whole example word for dictation.",
     "accepted": [
       "月"
     ],
@@ -700,18 +821,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-t"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-04",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-te",
+    "lesson": "hiragana-t",
     "prompt": "Temple.",
     "target": "てら",
     "kana": "てら",
     "spoken": "てら",
     "romaji": "tera.",
+    "focusKana": "て",
+    "focusRomaji": "te",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "て",
@@ -729,7 +853,7 @@ CARDS.unshift(...[
         "meaning": "temple"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on て (te). Say the whole example word for dictation.",
     "accepted": [
       "寺"
     ],
@@ -737,59 +861,61 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-t"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-05",
-    "lesson": "hiragana-travel",
-    "prompt": "Clock / watch.",
-    "target": "とけい",
-    "kana": "とけい",
-    "spoken": "とけい",
-    "romaji": "tokei.",
+    "id": "hiragana-sound-to",
+    "lesson": "hiragana-t",
+    "prompt": "Bird.",
+    "target": "とり",
+    "kana": "とり",
+    "spoken": "とり",
+    "romaji": "tori.",
+    "focusKana": "と",
+    "focusRomaji": "to",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "と",
         "romaji": "to"
       },
       {
-        "kana": "け",
-        "romaji": "ke"
-      },
-      {
-        "kana": "い",
-        "romaji": "i"
+        "kana": "り",
+        "romaji": "ri"
       }
     ],
     "keywords": [
       {
-        "ja": "とけい",
-        "romaji": "tokei",
-        "meaning": "clock / watch"
+        "ja": "とり",
+        "romaji": "tori",
+        "meaning": "bird"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation. The けい ending is often heard as a long e; keep both signs when reading.",
+    "note": "Focus on と (to). Say the whole example word for dictation.",
     "accepted": [
-      "時計"
+      "鳥"
     ],
     "source": "hiragana-supplement",
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-t"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-06",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-na",
+    "lesson": "hiragana-n",
     "prompt": "Summer.",
     "target": "なつ",
     "kana": "なつ",
     "spoken": "なつ",
     "romaji": "natsu.",
+    "focusKana": "な",
+    "focusRomaji": "na",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "な",
@@ -807,7 +933,7 @@ CARDS.unshift(...[
         "meaning": "summer"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on な (na). Say the whole example word for dictation.",
     "accepted": [
       "夏"
     ],
@@ -815,18 +941,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-n"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-07",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-ni",
+    "lesson": "hiragana-n",
     "prompt": "Meat.",
     "target": "にく",
     "kana": "にく",
     "spoken": "にく",
     "romaji": "niku.",
+    "focusKana": "に",
+    "focusRomaji": "ni",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "に",
@@ -844,7 +973,7 @@ CARDS.unshift(...[
         "meaning": "meat"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on に (ni). Say the whole example word for dictation.",
     "accepted": [
       "肉"
     ],
@@ -852,18 +981,101 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-n"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-08",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-nu",
+    "lesson": "hiragana-n",
+    "prompt": "Cloth.",
+    "target": "ぬの",
+    "kana": "ぬの",
+    "spoken": "ぬの",
+    "romaji": "nuno.",
+    "focusKana": "ぬ",
+    "focusRomaji": "nu",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "ぬ",
+        "romaji": "nu"
+      },
+      {
+        "kana": "の",
+        "romaji": "no"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "ぬの",
+        "romaji": "nuno",
+        "meaning": "cloth"
+      }
+    ],
+    "note": "Focus on ぬ (nu). Say the whole example word for dictation.",
+    "accepted": [
+      "布"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-n"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-ne",
+    "lesson": "hiragana-n",
+    "prompt": "Cat.",
+    "target": "ねこ",
+    "kana": "ねこ",
+    "spoken": "ねこ",
+    "romaji": "neko.",
+    "focusKana": "ね",
+    "focusRomaji": "ne",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "ね",
+        "romaji": "ne"
+      },
+      {
+        "kana": "こ",
+        "romaji": "ko"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "ねこ",
+        "romaji": "neko",
+        "meaning": "cat"
+      }
+    ],
+    "note": "Focus on ね (ne). Say the whole example word for dictation.",
+    "accepted": [
+      "猫"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-n"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-no",
+    "lesson": "hiragana-n",
     "prompt": "Nori seaweed.",
     "target": "のり",
     "kana": "のり",
     "spoken": "のり",
     "romaji": "nori.",
+    "focusKana": "の",
+    "focusRomaji": "no",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "の",
@@ -881,7 +1093,7 @@ CARDS.unshift(...[
         "meaning": "nori seaweed"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on の (no). Say the whole example word for dictation.",
     "accepted": [
       "海苔"
     ],
@@ -889,18 +1101,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-n"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-09",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-ha",
+    "lesson": "hiragana-h",
     "prompt": "Box.",
     "target": "はこ",
     "kana": "はこ",
     "spoken": "はこ",
     "romaji": "hako.",
+    "focusKana": "は",
+    "focusRomaji": "ha",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "は",
@@ -918,7 +1133,7 @@ CARDS.unshift(...[
         "meaning": "box"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on は (ha). Say the whole example word for dictation.",
     "accepted": [
       "箱"
     ],
@@ -926,18 +1141,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-h"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-10",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-hi",
+    "lesson": "hiragana-h",
     "prompt": "Person.",
     "target": "ひと",
     "kana": "ひと",
     "spoken": "ひと",
     "romaji": "hito.",
+    "focusKana": "ひ",
+    "focusRomaji": "hi",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "ひ",
@@ -955,7 +1173,7 @@ CARDS.unshift(...[
         "meaning": "person"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on ひ (hi). Say the whole example word for dictation.",
     "accepted": [
       "人"
     ],
@@ -963,18 +1181,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-h"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-11",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-fu",
+    "lesson": "hiragana-h",
     "prompt": "Boat.",
     "target": "ふね",
     "kana": "ふね",
     "spoken": "ふね",
     "romaji": "fune.",
+    "focusKana": "ふ",
+    "focusRomaji": "fu",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "ふ",
@@ -992,7 +1213,7 @@ CARDS.unshift(...[
         "meaning": "boat"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on ふ (fu). Say the whole example word for dictation.",
     "accepted": [
       "船",
       "舟"
@@ -1001,18 +1222,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-h"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-12",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-he",
+    "lesson": "hiragana-h",
     "prompt": "Room.",
     "target": "へや",
     "kana": "へや",
     "spoken": "へや",
     "romaji": "heya.",
+    "focusKana": "へ",
+    "focusRomaji": "he",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "へ",
@@ -1030,7 +1254,7 @@ CARDS.unshift(...[
         "meaning": "room"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on へ (he). Say the whole example word for dictation.",
     "accepted": [
       "部屋"
     ],
@@ -1038,18 +1262,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-h"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-travel-13",
-    "lesson": "hiragana-travel",
+    "id": "hiragana-sound-ho",
+    "lesson": "hiragana-h",
     "prompt": "Star.",
     "target": "ほし",
     "kana": "ほし",
     "spoken": "ほし",
     "romaji": "hoshi.",
+    "focusKana": "ほ",
+    "focusRomaji": "ho",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "ほ",
@@ -1067,7 +1294,7 @@ CARDS.unshift(...[
         "meaning": "star"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on ほ (ho). Say the whole example word for dictation.",
     "accepted": [
       "星"
     ],
@@ -1075,18 +1302,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-travel"
+      "hiragana-h"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-01",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-ma",
+    "lesson": "hiragana-m",
     "prompt": "Beans.",
     "target": "まめ",
     "kana": "まめ",
     "spoken": "まめ",
     "romaji": "mame.",
+    "focusKana": "ま",
+    "focusRomaji": "ma",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "ま",
@@ -1104,7 +1334,7 @@ CARDS.unshift(...[
         "meaning": "beans"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on ま (ma). Say the whole example word for dictation.",
     "accepted": [
       "豆"
     ],
@@ -1112,18 +1342,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-m"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-02",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-mi",
+    "lesson": "hiragana-m",
     "prompt": "Ear / ears.",
     "target": "みみ",
     "kana": "みみ",
     "spoken": "みみ",
     "romaji": "mimi.",
+    "focusKana": "み",
+    "focusRomaji": "mi",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "み",
@@ -1141,7 +1374,7 @@ CARDS.unshift(...[
         "meaning": "ear / ears"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on み (mi). Say the whole example word for dictation.",
     "accepted": [
       "耳"
     ],
@@ -1149,18 +1382,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-m"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-03",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-mu",
+    "lesson": "hiragana-m",
     "prompt": "Insect.",
     "target": "むし",
     "kana": "むし",
     "spoken": "むし",
     "romaji": "mushi.",
+    "focusKana": "む",
+    "focusRomaji": "mu",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "む",
@@ -1178,7 +1414,7 @@ CARDS.unshift(...[
         "meaning": "insect"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on む (mu). Say the whole example word for dictation.",
     "accepted": [
       "虫"
     ],
@@ -1186,18 +1422,61 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-m"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-04",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-me",
+    "lesson": "hiragana-m",
+    "prompt": "Beans.",
+    "target": "まめ",
+    "kana": "まめ",
+    "spoken": "まめ",
+    "romaji": "mame.",
+    "focusKana": "め",
+    "focusRomaji": "me",
+    "focusIndex": 1,
+    "kanaParts": [
+      {
+        "kana": "ま",
+        "romaji": "ma"
+      },
+      {
+        "kana": "め",
+        "romaji": "me"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "まめ",
+        "romaji": "mame",
+        "meaning": "beans"
+      }
+    ],
+    "note": "Focus on め (me). Say the whole example word for dictation. Revisit ma-me: today, notice the final sign.",
+    "accepted": [
+      "豆"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-m"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-mo",
+    "lesson": "hiragana-m",
     "prompt": "Peach.",
     "target": "もも",
     "kana": "もも",
     "spoken": "もも",
     "romaji": "momo.",
+    "focusKana": "も",
+    "focusRomaji": "mo",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "も",
@@ -1215,7 +1494,7 @@ CARDS.unshift(...[
         "meaning": "peach"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on も (mo). Say the whole example word for dictation.",
     "accepted": [
       "桃"
     ],
@@ -1223,18 +1502,101 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-m"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-05",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-ya",
+    "lesson": "hiragana-y",
+    "prompt": "Mountain.",
+    "target": "やま",
+    "kana": "やま",
+    "spoken": "やま",
+    "romaji": "yama.",
+    "focusKana": "や",
+    "focusRomaji": "ya",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "や",
+        "romaji": "ya"
+      },
+      {
+        "kana": "ま",
+        "romaji": "ma"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "やま",
+        "romaji": "yama",
+        "meaning": "mountain"
+      }
+    ],
+    "note": "Focus on や (ya). Say the whole example word for dictation.",
+    "accepted": [
+      "山"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-y"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-yu",
+    "lesson": "hiragana-y",
+    "prompt": "Snow.",
+    "target": "ゆき",
+    "kana": "ゆき",
+    "spoken": "ゆき",
+    "romaji": "yuki.",
+    "focusKana": "ゆ",
+    "focusRomaji": "yu",
+    "focusIndex": 0,
+    "kanaParts": [
+      {
+        "kana": "ゆ",
+        "romaji": "yu"
+      },
+      {
+        "kana": "き",
+        "romaji": "ki"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "ゆき",
+        "romaji": "yuki",
+        "meaning": "snow"
+      }
+    ],
+    "note": "Focus on ゆ (yu). Say the whole example word for dictation.",
+    "accepted": [
+      "雪"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-y"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-yo",
+    "lesson": "hiragana-y",
     "prompt": "Night.",
     "target": "よる",
     "kana": "よる",
     "spoken": "よる",
     "romaji": "yoru.",
+    "focusKana": "よ",
+    "focusRomaji": "yo",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "よ",
@@ -1252,7 +1614,7 @@ CARDS.unshift(...[
         "meaning": "night"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on よ (yo). Say the whole example word for dictation.",
     "accepted": [
       "夜"
     ],
@@ -1260,18 +1622,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-y"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-06",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-ra",
+    "lesson": "hiragana-r",
     "prompt": "Cherry blossom.",
     "target": "さくら",
     "kana": "さくら",
     "spoken": "さくら",
     "romaji": "sakura.",
+    "focusKana": "ら",
+    "focusRomaji": "ra",
+    "focusIndex": 2,
     "kanaParts": [
       {
         "kana": "さ",
@@ -1293,7 +1658,7 @@ CARDS.unshift(...[
         "meaning": "cherry blossom"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on ら (ra). Say the whole example word for dictation. The highlighted sound is inside this useful word.",
     "accepted": [
       "桜",
       "櫻"
@@ -1302,18 +1667,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-r"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-07",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-ri",
+    "lesson": "hiragana-r",
     "prompt": "Squirrel.",
     "target": "りす",
     "kana": "りす",
     "spoken": "りす",
     "romaji": "risu.",
+    "focusKana": "り",
+    "focusRomaji": "ri",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "り",
@@ -1331,7 +1699,7 @@ CARDS.unshift(...[
         "meaning": "squirrel"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on り (ri). Say the whole example word for dictation.",
     "accepted": [
       "栗鼠"
     ],
@@ -1339,18 +1707,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-r"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-08",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-ru",
+    "lesson": "hiragana-r",
     "prompt": "Car.",
     "target": "くるま",
     "kana": "くるま",
     "spoken": "くるま",
     "romaji": "kuruma.",
+    "focusKana": "る",
+    "focusRomaji": "ru",
+    "focusIndex": 1,
     "kanaParts": [
       {
         "kana": "く",
@@ -1372,7 +1743,7 @@ CARDS.unshift(...[
         "meaning": "car"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on る (ru). Say the whole example word for dictation. The highlighted sound is inside this useful word.",
     "accepted": [
       "車"
     ],
@@ -1380,18 +1751,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-r"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-09",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-re",
+    "lesson": "hiragana-r",
     "prompt": "History.",
     "target": "れきし",
     "kana": "れきし",
     "spoken": "れきし",
     "romaji": "rekishi.",
+    "focusKana": "れ",
+    "focusRomaji": "re",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "れ",
@@ -1413,7 +1787,7 @@ CARDS.unshift(...[
         "meaning": "history"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on れ (re). Say the whole example word for dictation.",
     "accepted": [
       "歴史"
     ],
@@ -1421,18 +1795,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-r"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-10",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-ro",
+    "lesson": "hiragana-r",
     "prompt": "Bag.",
     "target": "ふくろ",
     "kana": "ふくろ",
     "spoken": "ふくろ",
     "romaji": "fukuro.",
+    "focusKana": "ろ",
+    "focusRomaji": "ro",
+    "focusIndex": 2,
     "kanaParts": [
       {
         "kana": "ふ",
@@ -1454,7 +1831,7 @@ CARDS.unshift(...[
         "meaning": "bag"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on ろ (ro). Say the whole example word for dictation. The highlighted sound is inside this useful word.",
     "accepted": [
       "袋"
     ],
@@ -1462,18 +1839,21 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-r"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-11",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-wa",
+    "lesson": "hiragana-w",
     "prompt": "I / me.",
     "target": "わたし",
     "kana": "わたし",
     "spoken": "わたし",
     "romaji": "watashi.",
+    "focusKana": "わ",
+    "focusRomaji": "wa",
+    "focusIndex": 0,
     "kanaParts": [
       {
         "kana": "わ",
@@ -1495,7 +1875,7 @@ CARDS.unshift(...[
         "meaning": "i / me"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation.",
+    "note": "Focus on わ (wa). Say the whole example word for dictation.",
     "accepted": [
       "私"
     ],
@@ -1503,18 +1883,82 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-w"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   },
   {
-    "id": "hiragana-more-12",
-    "lesson": "hiragana-more",
+    "id": "hiragana-sound-o-particle",
+    "lesson": "hiragana-w",
+    "prompt": "Sushi, please.",
+    "target": "すしをください",
+    "kana": "すしをください",
+    "spoken": "すしをください",
+    "romaji": "sushi o kudasai.",
+    "focusKana": "を",
+    "focusRomaji": "o",
+    "focusIndex": 2,
+    "kanaParts": [
+      {
+        "kana": "す",
+        "romaji": "su"
+      },
+      {
+        "kana": "し",
+        "romaji": "shi"
+      },
+      {
+        "kana": "を",
+        "romaji": "o"
+      },
+      {
+        "kana": "く",
+        "romaji": "ku"
+      },
+      {
+        "kana": "だ",
+        "romaji": "da"
+      },
+      {
+        "kana": "さ",
+        "romaji": "sa"
+      },
+      {
+        "kana": "い",
+        "romaji": "i"
+      }
+    ],
+    "keywords": [
+      {
+        "ja": "すしをください",
+        "romaji": "sushi o kudasai",
+        "meaning": "sushi, please"
+      }
+    ],
+    "note": "Focus on を (o). Say the whole example word for dictation. This grammar particle sounds like o; learn it inside a request.",
+    "accepted": [
+      "寿司をください",
+      "鮨をください"
+    ],
+    "source": "hiragana-supplement",
+    "example": "",
+    "grammar": [],
+    "targets": [
+      "hiragana-w"
+    ],
+    "type": "hiragana-step"
+  },
+  {
+    "id": "hiragana-sound-n",
+    "lesson": "hiragana-w",
     "prompt": "Mandarin orange.",
     "target": "みかん",
     "kana": "みかん",
     "spoken": "みかん",
     "romaji": "mikan.",
+    "focusKana": "ん",
+    "focusRomaji": "n",
+    "focusIndex": 2,
     "kanaParts": [
       {
         "kana": "み",
@@ -1536,7 +1980,7 @@ CARDS.unshift(...[
         "meaning": "mandarin orange"
       }
     ],
-    "note": "Read each sign, then say the whole word in one dictation. The final ん is its own beat: mi-ka-n.",
+    "note": "Focus on ん (n). Say the whole example word for dictation. Final n is a beat of its own: mi-ka-n.",
     "accepted": [
       "蜜柑"
     ],
@@ -1544,9 +1988,9 @@ CARDS.unshift(...[
     "example": "",
     "grammar": [],
     "targets": [
-      "hiragana-more"
+      "hiragana-w"
     ],
-    "type": "hiragana-word"
+    "type": "hiragana-step"
   }
 ]);
 const HIRAGANA_CHART = [
@@ -1766,64 +2210,646 @@ const HIRAGANA_CHART = [
     null
   ]
 ];
-Object.assign(COUNTER_GUIDES,{
-  "hiragana-first": [
-    [
-      "Read a whole word",
-      "ゆき is yuki, snow: ゆ (yu) + き (ki). Look at each sign, listen to the complete word, then say it together. The cards use two or three Japanese sound beats rather than isolated vowel sounds."
-    ],
-    [
-      "Keep romaji beside the signs",
-      "Romaji is a bridge to the sound. Compare ねこ (neko, cat) and いぬ (inu, dog). Start noticing the same signs when they return in other words."
-    ],
-    [
-      "Read kana; dictate normally",
-      "Your keyboard may write 雪 when you say yuki. That is accepted: these cards teach the hiragana reading, not kanji spelling. Homophones can still confuse dictation; use Accept my answer when the sound was right."
-    ],
-    [
-      "How practice works",
-      "Preparation and Listen and repeat show hiragana with romaji and a character breakdown. Recall and say hides those clues until you reveal or check the answer. Autoplay lets you see the word as you listen."
-    ]
-  ],
-  "hiragana-travel": [
-    [
-      "Learn the special row sounds",
-      "し is shi, ち is chi, つ is tsu and ふ is fu. Practise them inside words: しお (shio, salt), ちかい (chikai, nearby), つき (tsuki, moon), and ふね (fune, boat)."
-    ],
-    [
-      "Two signs or three",
-      "はこ is ha-ko, box. とけい is to-ke-i, clock or watch; the last two signs are often pronounced with a long e sound. へや is he-ya, room. Say the whole word rather than leaving gaps between signs."
-    ],
-    [
-      "Start with the basic shapes",
-      "These lessons cover the basic hiragana signs. Voiced marks, small ゃ・ゅ・ょ, and small っ are later steps. Use the reference below to look up a shape, then return to a word."
-    ]
-  ],
-  "hiragana-more": [
-    [
-      "Build up familiar pieces",
-      "まめ is ma-me, beans; みみ is mi-mi, ears; くるま is ku-ru-ma, car. Notice signs you have already met instead of learning each word as a new shape."
-    ],
-    [
-      "Give ん a beat",
-      "みかん is mi-ka-n, a mandarin orange. Final ん is a sound beat of its own. Japanese beats do not always match English syllables."
-    ],
-    [
-      "The last special sign: を",
-      "を is usually a grammar particle, pronounced o. It is best learned in a phrase: すしをください (sushi o kudasai), sushi please. The reference chart includes all 46 basic signs; the word cards introduce the other 45."
-    ],
-    [
-      "A useful next step",
-      "Once the shapes are familiar, try Recall and say for these words, then move on to the existing counting and traveller phrases. Romaji can be hidden in settings when you are ready."
-    ]
-  ]
-});
 Object.assign(LESSON_AUDIO,{
-  "hiragana-first": [
+  "hiragana-a": [
     {
       "lang": "en",
-      "text": "Let’s learn hiragana through short words. Keep the written word and its roman letters together. Our first word means snow.",
-      "display": "Let’s learn hiragana through short words. Keep the written word and its roman letters together. Our first word means snow."
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: red.",
+      "display": "Listen to this sound, then the example word: red."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "あ",
+      "display": "あ · a"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "あか",
+      "display": "あか · aka · red"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: dog.",
+      "display": "Listen to this sound, then the example word: dog."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "い",
+      "display": "い · i"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "いぬ",
+      "display": "いぬ · inu · dog"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: cow.",
+      "display": "Listen to this sound, then the example word: cow."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "う",
+      "display": "う · u"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "うし",
+      "display": "うし · ushi · cow"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: station.",
+      "display": "Listen to this sound, then the example word: station."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "え",
+      "display": "え · e"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "えき",
+      "display": "えき · eki · station"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: sound.",
+      "display": "Listen to this sound, then the example word: sound."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "お",
+      "display": "お · o"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "おと",
+      "display": "おと · oto · sound"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
+    }
+  ],
+  "hiragana-k": [
+    {
+      "lang": "en",
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: umbrella.",
+      "display": "Listen to this sound, then the example word: umbrella."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "か",
+      "display": "か · ka"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "かさ",
+      "display": "かさ · kasa · umbrella"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: kimono.",
+      "display": "Listen to this sound, then the example word: kimono."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "き",
+      "display": "き · ki"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "きもの",
+      "display": "きもの · kimono · kimono"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: shoes.",
+      "display": "Listen to this sound, then the example word: shoes."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "く",
+      "display": "く · ku"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "くつ",
+      "display": "くつ · kutsu · shoes"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: smoke.",
+      "display": "Listen to this sound, then the example word: smoke."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "け",
+      "display": "け · ke"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "けむり",
+      "display": "けむり · kemuri · smoke"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: voice.",
+      "display": "Listen to this sound, then the example word: voice."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "こ",
+      "display": "こ · ko"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "こえ",
+      "display": "こえ · koe · voice"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
+    }
+  ],
+  "hiragana-s": [
+    {
+      "lang": "en",
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: fish.",
+      "display": "Listen to this sound, then the example word: fish."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "さ",
+      "display": "さ · sa"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "さかな",
+      "display": "さかな · sakana · fish"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: salt.",
+      "display": "Listen to this sound, then the example word: salt."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "し",
+      "display": "し · shi"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "しお",
+      "display": "しお · shio · salt"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: sushi.",
+      "display": "Listen to this sound, then the example word: sushi."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "す",
+      "display": "す · su"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "すし",
+      "display": "すし · sushi · sushi"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: cicada.",
+      "display": "Listen to this sound, then the example word: cicada."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "せ",
+      "display": "せ · se"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "せみ",
+      "display": "せみ · semi · cicada"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: sky.",
+      "display": "Listen to this sound, then the example word: sky."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "そ",
+      "display": "そ · so"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "そら",
+      "display": "そら · sora · sky"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
+    }
+  ],
+  "hiragana-t": [
+    {
+      "lang": "en",
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: expensive.",
+      "display": "Listen to this sound, then the example word: expensive."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "た",
+      "display": "た · ta"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "たかい",
+      "display": "たかい · takai · expensive"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: nearby.",
+      "display": "Listen to this sound, then the example word: nearby."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ち",
+      "display": "ち · chi"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ちかい",
+      "display": "ちかい · chikai · nearby"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: moon.",
+      "display": "Listen to this sound, then the example word: moon."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "つ",
+      "display": "つ · tsu"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "つき",
+      "display": "つき · tsuki · moon"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: temple.",
+      "display": "Listen to this sound, then the example word: temple."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "て",
+      "display": "て · te"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "てら",
+      "display": "てら · tera · temple"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: bird.",
+      "display": "Listen to this sound, then the example word: bird."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "と",
+      "display": "と · to"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "とり",
+      "display": "とり · tori · bird"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
+    }
+  ],
+  "hiragana-n": [
+    {
+      "lang": "en",
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: summer.",
+      "display": "Listen to this sound, then the example word: summer."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "な",
+      "display": "な · na"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "なつ",
+      "display": "なつ · natsu · summer"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: meat.",
+      "display": "Listen to this sound, then the example word: meat."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "に",
+      "display": "に · ni"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "にく",
+      "display": "にく · niku · meat"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: cloth.",
+      "display": "Listen to this sound, then the example word: cloth."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ぬ",
+      "display": "ぬ · nu"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ぬの",
+      "display": "ぬの · nuno · cloth"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: cat.",
+      "display": "Listen to this sound, then the example word: cat."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ね",
+      "display": "ね · ne"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ねこ",
+      "display": "ねこ · neko · cat"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: nori seaweed.",
+      "display": "Listen to this sound, then the example word: nori seaweed."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "の",
+      "display": "の · no"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "のり",
+      "display": "のり · nori · nori seaweed"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
+    }
+  ],
+  "hiragana-h": [
+    {
+      "lang": "en",
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: box.",
+      "display": "Listen to this sound, then the example word: box."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "は",
+      "display": "は · ha"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "はこ",
+      "display": "はこ · hako · box"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: person.",
+      "display": "Listen to this sound, then the example word: person."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ひ",
+      "display": "ひ · hi"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ひと",
+      "display": "ひと · hito · person"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: boat.",
+      "display": "Listen to this sound, then the example word: boat."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ふ",
+      "display": "ふ · fu"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ふね",
+      "display": "ふね · fune · boat"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: room.",
+      "display": "Listen to this sound, then the example word: room."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "へ",
+      "display": "へ · he"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "へや",
+      "display": "へや · heya · room"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: star.",
+      "display": "Listen to this sound, then the example word: star."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ほ",
+      "display": "ほ · ho"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ほし",
+      "display": "ほし · hoshi · star"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
+    }
+  ],
+  "hiragana-m": [
+    {
+      "lang": "en",
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: beans.",
+      "display": "Listen to this sound, then the example word: beans."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ま",
+      "display": "ま · ma"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "まめ",
+      "display": "まめ · mame · beans"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: ear / ears.",
+      "display": "Listen to this sound, then the example word: ear / ears."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "み",
+      "display": "み · mi"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "みみ",
+      "display": "みみ · mimi · ear / ears"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: insect.",
+      "display": "Listen to this sound, then the example word: insect."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "む",
+      "display": "む · mu"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "むし",
+      "display": "むし · mushi · insect"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: beans.",
+      "display": "Listen to this sound, then the example word: beans."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "め",
+      "display": "め · me"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "まめ",
+      "display": "まめ · mame · beans"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: peach.",
+      "display": "Listen to this sound, then the example word: peach."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "も",
+      "display": "も · mo"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "もも",
+      "display": "もも · momo · peach"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
+    }
+  ],
+  "hiragana-y": [
+    {
+      "lang": "en",
+      "text": "This row introduces 3 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 3 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: mountain.",
+      "display": "Listen to this sound, then the example word: mountain."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "や",
+      "display": "や · ya"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "やま",
+      "display": "やま · yama · mountain"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: snow.",
+      "display": "Listen to this sound, then the example word: snow."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ゆ",
+      "display": "ゆ · yu"
     },
     {
       "lang": "ja-JP",
@@ -1832,147 +2858,167 @@ Object.assign(LESSON_AUDIO,{
     },
     {
       "lang": "en",
-      "text": "There are two signs. Follow them from left to right as you listen to the complete word again.",
-      "display": "There are two signs. Follow them from left to right as you listen to the complete word again."
+      "text": "Listen to this sound, then the example word: night.",
+      "display": "Listen to this sound, then the example word: night."
     },
     {
       "lang": "ja-JP",
-      "text": "ゆき",
-      "display": "ゆき · ゆ yu + き ki"
-    },
-    {
-      "lang": "en",
-      "text": "Now cat, then dog. Follow each sign as you listen.",
-      "display": "Now cat, then dog. Follow each sign as you listen."
+      "text": "よ",
+      "display": "よ · yo"
     },
     {
       "lang": "ja-JP",
-      "text": "ねこ、いぬ",
-      "display": "ねこ neko · いぬ inu"
+      "text": "よる",
+      "display": "よる · yoru · night"
     },
     {
       "lang": "en",
-      "text": "Try house, then station.",
-      "display": "Try house, then station."
-    },
-    {
-      "lang": "ja-JP",
-      "text": "いえ、えき",
-      "display": "いえ ie · えき eki"
-    },
-    {
-      "lang": "en",
-      "text": "In practice, say the whole word into the Japanese keyboard. It may write a kanji character instead of hiragana. That normal spelling is accepted. The aim here is to connect the sound with the hiragana shapes.",
-      "display": "In practice, say the whole word into the Japanese keyboard. It may write a kanji character instead of hiragana. That normal spelling is accepted. The aim here is to connect the sound with the hiragana shapes."
-    },
-    {
-      "lang": "en",
-      "text": "Finally, umbrella, sushi, and shoes.",
-      "display": "Finally, umbrella, sushi, and shoes."
-    },
-    {
-      "lang": "ja-JP",
-      "text": "かさ、すし、くつ",
-      "display": "かさ kasa · すし sushi · くつ kutsu"
-    },
-    {
-      "lang": "en",
-      "text": "Start with the preparation list. Listen to each word, notice its signs, then use Listen and repeat.",
-      "display": "Start with the preparation list. Listen to each word, notice its signs, then use Listen and repeat."
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
     }
   ],
-  "hiragana-travel": [
+  "hiragana-r": [
     {
       "lang": "en",
-      "text": "This lesson adds more everyday words. Listen for the sounds that differ from a simple consonant and vowel pattern. Salt; nearby; moon; boat.",
-      "display": "This lesson adds more everyday words. Listen for the sounds that differ from a simple consonant and vowel pattern. Salt; nearby; moon; boat."
+      "text": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 5 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: cherry blossom.",
+      "display": "Listen to this sound, then the example word: cherry blossom."
     },
     {
       "lang": "ja-JP",
-      "text": "しお、ちかい、つき、ふね",
-      "display": "しお shio · ちかい chikai · つき tsuki · ふね fune"
-    },
-    {
-      "lang": "en",
-      "text": "Now box, person, room, and star. See how each written sign matches part of the word.",
-      "display": "Now box, person, room, and star. See how each written sign matches part of the word."
+      "text": "ら",
+      "display": "ら · ra"
     },
     {
       "lang": "ja-JP",
-      "text": "はこ、ひと、へや、ほし",
-      "display": "はこ hako · ひと hito · へや heya · ほし hoshi"
+      "text": "さくら",
+      "display": "さくら · sakura · cherry blossom"
     },
     {
       "lang": "en",
-      "text": "The word for a clock or watch has three signs. Its ending is often heard as a long vowel.",
-      "display": "The word for a clock or watch has three signs. Its ending is often heard as a long vowel."
+      "text": "Listen to this sound, then the example word: squirrel.",
+      "display": "Listen to this sound, then the example word: squirrel."
     },
     {
       "lang": "ja-JP",
-      "text": "とけい",
-      "display": "とけい · to-ke-i · clock / watch"
-    },
-    {
-      "lang": "en",
-      "text": "The words for expensive and nearby are three beats each.",
-      "display": "The words for expensive and nearby are three beats each."
+      "text": "り",
+      "display": "り · ri"
     },
     {
       "lang": "ja-JP",
-      "text": "たかい、ちかい",
-      "display": "たかい takai · ちかい chikai"
+      "text": "りす",
+      "display": "りす · risu · squirrel"
     },
     {
       "lang": "en",
-      "text": "Try the whole-word cards, with the hiragana and roman letters together. The reference chart is there whenever you need to look up a shape.",
-      "display": "Try the whole-word cards, with the hiragana and roman letters together. The reference chart is there whenever you need to look up a shape."
+      "text": "Listen to this sound, then the example word: car.",
+      "display": "Listen to this sound, then the example word: car."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "る",
+      "display": "る · ru"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "くるま",
+      "display": "くるま · kuruma · car"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: history.",
+      "display": "Listen to this sound, then the example word: history."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "れ",
+      "display": "れ · re"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "れきし",
+      "display": "れきし · rekishi · history"
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: bag.",
+      "display": "Listen to this sound, then the example word: bag."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ろ",
+      "display": "ろ · ro"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ふくろ",
+      "display": "ふくろ · fukuro · bag"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
     }
   ],
-  "hiragana-more": [
+  "hiragana-w": [
     {
       "lang": "en",
-      "text": "Let’s finish the basic signs through more short words. Beans, ears, and peach.",
-      "display": "Let’s finish the basic signs through more short words. Beans, ears, and peach."
+      "text": "This row introduces 3 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later.",
+      "display": "This row introduces 3 sounds. Learn one highlighted sign at a time. The other signs in the example word are previews; you will meet them again later."
+    },
+    {
+      "lang": "en",
+      "text": "Listen to this sound, then the example word: i / me.",
+      "display": "Listen to this sound, then the example word: i / me."
     },
     {
       "lang": "ja-JP",
-      "text": "まめ、みみ、もも",
-      "display": "まめ mame · みみ mimi · もも momo"
-    },
-    {
-      "lang": "en",
-      "text": "Now night, cherry blossom, and car.",
-      "display": "Now night, cherry blossom, and car."
+      "text": "わ",
+      "display": "わ · wa"
     },
     {
       "lang": "ja-JP",
-      "text": "よる、さくら、くるま",
-      "display": "よる yoru · さくら sakura · くるま kuruma"
+      "text": "わたし",
+      "display": "わたし · watashi · i / me"
     },
     {
       "lang": "en",
-      "text": "One sign at the end of a word deserves its own beat. Listen to the word for mandarin orange.",
-      "display": "One sign at the end of a word deserves its own beat. Listen to the word for mandarin orange."
+      "text": "Listen to this sound, then the example word: sushi, please.",
+      "display": "Listen to this sound, then the example word: sushi, please."
     },
     {
       "lang": "ja-JP",
-      "text": "みかん",
-      "display": "みかん · mi-ka-n · mandarin orange"
-    },
-    {
-      "lang": "en",
-      "text": "The final special sign is usually used as a grammar particle, rather than a whole word. It sounds like the vowel in the following request: sushi please.",
-      "display": "The final special sign is usually used as a grammar particle, rather than a whole word. It sounds like the vowel in the following request: sushi please."
+      "text": "を",
+      "display": "を · o"
     },
     {
       "lang": "ja-JP",
       "text": "すしをください",
-      "display": "すしをください · sushi o kudasai"
+      "display": "すしをください · sushi o kudasai · sushi, please"
     },
     {
       "lang": "en",
-      "text": "You have now met the basic hiragana through words and a phrase. This is a beginning, not a handwriting test. Return to these words, notice the shapes in your traveller phrases, and hide the roman letters when you feel ready.",
-      "display": "You have now met the basic hiragana through words and a phrase. This is a beginning, not a handwriting test. Return to these words, notice the shapes in your traveller phrases, and hide the roman letters when you feel ready."
+      "text": "Listen to this sound, then the example word: mandarin orange.",
+      "display": "Listen to this sound, then the example word: mandarin orange."
+    },
+    {
+      "lang": "ja-JP",
+      "text": "ん",
+      "display": "ん · n"
+    },
+    {
+      "lang": "ja-JP",
+      "text": "みかん",
+      "display": "みかん · mikan · mandarin orange"
+    },
+    {
+      "lang": "en",
+      "text": "Return to the one-sound view. Repeat the example word, then move on when you are ready.",
+      "display": "Return to the one-sound view. Repeat the example word, then move on when you are ready."
     }
   ]
 });

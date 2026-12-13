@@ -65,3 +65,16 @@ body.pocket-locked{overflow:hidden}
 .hiragana-reference summary{padding:4px 0;font-size:16px}.hiragana-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:16px}
 .hiragana-grid>div{text-align:center;padding:6px 2px;border-radius:8px;background:#eef2ea}.hiragana-grid strong{display:block;font-size:25px}.hiragana-grid span{display:block;font-size:14px}
 .compact-practice .hiragana-cue{padding:4px 10px;margin:4px 0 8px}.compact-practice .hiragana-large{font-size:28px!important}
+
+.sound-lesson{padding:18px;margin:20px 0;border:1px solid #d9ded6;border-radius:16px;background:#fffefa}.sound-lesson>p{margin:8px 0}.sound-tip{font-size:15px;line-height:1.45;color:#5d6e63}
+.sound-focus{display:flex;gap:24px;align-items:center;margin:8px 0}.sound-focus [lang=ja]{font-size:88px;line-height:1.2;font-weight:600}.sound-focus span:last-child{font-size:28px}
+.sound-reading{font-size:22px}.sound-lesson mark,.hiragana-cue mark,.model mark{background:#fae4a7;border-radius:4px;color:inherit;padding:0 2px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.sound-nav{display:flex;gap:10px;margin-top:18px}.sound-nav button{flex:1;min-height:48px}.sound-nav .primary{margin:0}
+#hiraganaHear,#hiraganaPractise{width:100%;min-height:46px}#lessonAudioDetails{margin:16px 0;border:1px solid #d9ded6;border-radius:12px;padding:12px}#lessonAudioDetails>summary{font-size:16px;padding:4px 0}
+#lessonAudioDetails .lesson-audio{margin:12px 0 0;border:0;padding:12px}
+
+.hiragana-learning #setup>.eyebrow,.hiragana-learning #setup>h1,.hiragana-learning #setup>.lede{display:none}
+.hiragana-learning .lesson-title{margin-bottom:12px}.hiragana-learning .sound-lesson{margin-top:12px}
+
+.hiragana-learning header{margin-bottom:16px}.hiragana-learning .lesson-title{padding:12px 0;margin-bottom:0}.sound-focus [lang=ja]{font-size:72px}
+#hiraganaSoundStatus:empty{display:none}.sound-nav{margin-top:12px}

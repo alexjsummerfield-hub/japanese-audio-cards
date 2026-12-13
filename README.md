@@ -1,6 +1,6 @@
 # Japanese audio cards
 
-Audio-first Japanese for travellers practice, with 177 cards across seventeen lessons from the supplied course handouts.
+Audio-first Japanese for travellers practice, with 183 cards across twenty-four lessons from the supplied course handouts.
 
 ## Practice on iPhone
 
@@ -42,6 +42,8 @@ The system-default Australian preference is applied once on this upgrade; later 
 
 ## Hiragana opening section
 
-Three lessons introduce 40 whole words of two or three Japanese sound beats, beginning with ゆき (yuki, snow). Preparation shows large hiragana, romaji and a sign-by-sign breakdown; Listen and repeat shows these aids before dictation. Recall and say keeps them hidden until revealing or checking the answer. Hiragana remains visible in the model and Autoplay for these lessons regardless of the general script setting; romaji can still be hidden.
+The beginner view introduces one basic sign at a time in standard row order: a/i/u/e/o, then ka/ki/ku/ke/ko, and so on. Ten small row lessons contain 46 focused steps. Each step shows one large character, its romaji, and a highlighted example word: あ → あか (aka, red), then い → いぬ (inu, dog). At か the example is かさ (kasa, umbrella). Other signs in a word are explicitly previews; the learner need only focus on the highlighted sign.
 
-Whole-word audio uses the existing Japanese voice and speed. Normal kanji transcriptions such as 雪, 猫 and 駅 are accepted. Homophones can still confuse keyboard dictation, so manual acceptance remains available. The word set covers 45 basic signs; を is taught in a full request and included in the 46-sign reference chart. Narrated bilingual introductions accompany all three lessons. This is a reading introduction, with voiced marks and small kana left for a later step. Existing card IDs and learning history are preserved.
+**Hear sound + word** plays the sign and then the complete word with the Japanese voice. Previous/Next sound keeps progress manual; the position in each row is remembered. **Practise this word** starts one-word Listen and repeat for dictation. Whole-row Listen and repeat stays in character order. Autoplay introduces the sound before the word, retaining the existing twice-on-first-pass word repetition and two shuffled revision passes.
+
+The former word list is hidden for these beginner rows. The full 46-sign reference and spoken row overview are optional and collapsed. Normal kanji dictation spellings remain accepted. Examples are two or three sound beats where practical; を is taught in a full request and ん in mikan. Example words may be reused to draw attention to a different sign, such as ma-me at め. Romaji can be hidden with the existing setting. All other course cards are retained; old retired hiragana history remains stored, with new sound-step IDs keeping the revised learning history separate.
